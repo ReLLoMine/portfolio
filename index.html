@@ -1,153 +1,183 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-RU-Compatible" content="IE=edge">
-    <link rel="icon" type="image/png" href="assets/img/favicon.png">
-    
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/styles.css">
-    <title>Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вячеслав Лещенко — DevOps / Platform Engineer</title>
+  <meta name="description" content="Вячеслав Лещенко — DevOps / Platform Engineer: OKD / OpenShift, Kubernetes, Tekton, Linux, Go и Python. Проекты, опыт и резюме.">
+  <meta name="theme-color" content="#0f0f23">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rellomine.github.io/portfolio/">
+  <meta property="og:title" content="Вячеслав Лещенко — DevOps / Platform Engineer">
+  <meta property="og:description" content="OKD / OpenShift, Kubernetes, Tekton, Linux, Go и Python. Проекты, опыт и резюме.">
+  <meta property="og:image" content="https://rellomine.github.io/portfolio/assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-    <div class="bg">
-        <nav class="nav">
-            <div class="container">
-                <div class="nav-row">
-                    <a href="./index.html" class="logo"><strong>ReLLoMine's</strong> portfolio</a>
-    
-                    <button type="button" class="header__menu-switcher menu-switcher" >
-                        <img src="assets/img/flatline.svg" alt class="menu-switcher__line">
-                        <img src="assets/img/flatline.svg" alt class="menu-switcher__line">
-                        <img src="assets/img/flatline.svg" alt class="menu-switcher__line">
-                      </button>
-                    <ul class="nav-list header__navigation" >
-                        <li class="nav-list__item"><a href="./index.html" class="nav-list__link nav-list__link--active">Проекты</a></li>
-                        <li class="nav-list__item"><a href="./skills.html" class="nav-list__link">Навыки</a></li>
-                        <li class="nav-list__item"><a href="./contacts.html" class="nav-list__link">Контакты</a></li>
-                        <li class="nav-list__item"><a href="./about.html" class="nav-list__link">Обо мне</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top">ReLLoMine<span>.dev</span></a>
 
-        <header class="header" data-aos="fade">
-            <div class="header__wrapper">
-                <h1 class="header__title">
-                    <strong>Меня зовут  <em>Вячеслав</em></strong><br>
-                </h1>
-            </div>
+      <button type="button" class="nav-toggle" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
 
-            <div class="header__wrapper">
-                <h1 class="header__title">
-                    Программист-разработчик
-                </h1>
-                <a href="./Resume_CV.pdf" class="btn">Посмотреть Резюме</a>
-            </div>
-        </header>
-
-        <main class="section">
-            <div class="container">
-                <h2 class="title-1" data-aos="fade">Мои Проекты</h2>
-                <ul class="projects">
-                    <li class="project" data-aos="fade-right">
-                        <a href="./project-page1.html">
-                            <div class="project__img__wrapper">
-                                <img src="assets/img/projects/01.png" alt="Project img" class="project_back__img">
-                                <img src="assets/img/projects/01.png" alt="Project img" class="project__img">
-                            </div>
-                            <h3 class="project__title">Pacman</h3>
-                        </a>
-                    </li>
-                    <li class="project" data-aos="fade-left">
-                        <a href="./project-page2.html">
-                            <div class="project__img__wrapper">
-                                <img src="assets/img/projects/02.png" alt="Project img" class="project_back__img">
-                                <img src="assets/img/projects/02.png" alt="Project img" class="project__img">
-                            </div>
-                            <h3 class="project__title">Raspberry(PI)Craft</h3>
-                        </a>
-                    </li>
-                    <li class="project" data-aos="fade-right">
-                        <a href="./project-page3.html">
-                            <div class="project__img__wrapper">
-                                <img src="assets/img/projects/03.png" alt="Project img" class="project_back__img">
-                                <img src="assets/img/projects/03.png" alt="Project img" class="project__img">
-                            </div>
-                            <h3 class="project__title">StarCraft II <br> Discord Rich Presence </h3>
-                        </a>
-                    </li>
-                    <li class="project" data-aos="fade-left">
-                        <a href="./project-page4.html">
-                            <div class="project__img__wrapper">
-                                <img src="assets/img/projects/04.png" alt="Project img" class="project_back__img">
-                                <img src="assets/img/projects/04.png" alt="Project img" class="project__img">
-                            </div>
-                            <h3 class="project__title">Discord Hyena Bot</h3>
-                        </a>
-                    </li>
-                    <li class="project" data-aos="fade-right">
-                        <a href="./project-page5.html">
-                            <div class="project__img__wrapper">
-                                <img src="assets/img/projects/05.png" alt="Project img" class="project_back__img">
-                                <img src="assets/img/projects/05.png" alt="Project img" class="project__img">
-                            </div>
-                            <h3 class="project__title">Call Service</h3>
-                        </a>
-                    </li>
-                    <li class="project" data-aos="fade-left">
-                        <a href="./project-page6.html">
-                            <div class="project__img__wrapper">
-                                <img src="assets/img/projects/06.png" alt="Project img" class="project_back__img">
-                                <img src="assets/img/projects/06.png" alt="Project img" class="project__img">
-                            </div>
-                            <h3 class="project__title">Keyboard Click</h3>
-                        </a>
-                    </li>
-    
-                </ul>
-            </div>
-            <section class="stat" data-aos="fade">
-                <div class="container stat-container">
-                    <div class="stat-card">
-                        <h3 class="stat-title">6+</h3>
-                        <p class="stat-descr">Проектов</p>
-                    </div>
-                    <div class="stat-card">
-                        <h3 class="stat-title">C++/C#</h3>
-                        <p class="stat-descr">5 лет опыта</p>
-                    </div>
-                    <div class="stat-card">
-                        <h3 class="stat-title">Python</h3>
-                        <p class="stat-descr"> 4 года опыта</p>
-                    </div>         
-                </div>
-            </section>
-        </main>
-        <footer class="footer">
-            <div class="container">
-                <div class="footer__wrapper">
-                    <ul class="social">
-                        <li class="social__item"><a href="https://vk.com/rellomine"><img src="assets/img/icons/vk.svg" alt="Link"></a></li>
-                        <li class="social__item"><a href="https://instagram.com/rellomine"><img src="assets/img/icons/instagram.svg" alt="Link"></a></li>
-                        <li class="social__item"><a href="https://x.com/rellomine1"><img src="assets/img/icons/twitter.svg" alt="Link"></a></li>
-                        <li class="social__item"><a href="https://github.com/rellomine"><img src="assets/img/icons/gitHub.svg" alt="Link"></a></li>
-                        <li class="social__item"><a href="https://linkedin.com/rellomine"><img src="assets/img/icons/linkedIn.svg" alt="Link"></a></li>
-                    </ul>
-                    <div class="copyright">
-                        <p>© 2023 @rellomine</p>
-                    </div>
-                </div>
-            </div>
-        </footer>
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <a href="#about">О себе</a>
+        <a href="#experience">Опыт</a>
+        <a href="#projects">Проекты</a>
+        <a href="#skills">Навыки</a>
+        <a href="resume.html" class="nav-resume">Резюме ↗</a>
+      </nav>
     </div>
+  </header>
 
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="assets/js/main.js"></script>
-    <script>
-        AOS.init();
-    </script>
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero__text">
+        <p class="eyebrow"><span class="dot"></span> DevOps / Platform Engineer · Москва</p>
+        <h1>Вячеслав <span>Лещенко</span></h1>
+        <p class="hero__lead">
+          Строю и поддерживаю инфраструктуру: OKD / OpenShift, Kubernetes, Tekton и Linux.
+          Автоматизирую то, что можно автоматизировать — на Go, Python и Bash.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projects">Смотреть проекты</a>
+          <a class="btn btn--ghost" href="resume.html">Резюме</a>
+        </div>
+        <div class="hero__facts">
+          <div class="fact"><strong data-experience-total>—</strong><span>опыта в IT</span></div>
+          <div class="fact"><strong>OKD / K8s</strong><span>платформа</span></div>
+          <div class="fact"><strong>Go · Python · Bash</strong><span>стек</span></div>
+        </div>
+      </div>
 
+      <div class="hero__art">
+        <figure class="portrait">
+          <img src="assets/img/me.webp" alt="Вячеслав Лещенко" width="840" height="1050">
+          <figcaption><span>Viacheslav Leshchenko</span><span>Moscow · 2026</span></figcaption>
+        </figure>
+        <div class="code-card" aria-hidden="true">
+          <div class="cc-head"><i></i><i></i><i></i></div>
+          <div><span class="c">$</span> kubectl get nodes</div>
+          <div><span class="k">okd-sno</span> <span class="s">Ready</span> control-plane</div>
+          <div><span class="c">#</span> tekton pipelines: <span class="s">3 active</span></div>
+          <div><span class="c">#</span> go build ./... <span class="s">ok</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- О себе -->
+    <section class="section section--line" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title"><span class="num">01</span> О себе</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal" id="about-text"></div>
+          <div class="about-cards">
+            <div class="mini-card reveal">
+              <div class="label">Сейчас</div>
+              <p>Стажёр-инженер в Яндексе, команда Video Platform DevOps.</p>
+            </div>
+            <div class="mini-card reveal">
+              <div class="label">Фокус</div>
+              <p>OKD / OpenShift, Kubernetes, Tekton, Linux. Go и Python для автоматизации.</p>
+            </div>
+            <div class="mini-card reveal">
+              <div class="label">Подход</div>
+              <p>Инфраструктура как код, воспроизводимая доставка и спокойная отладка сложных сбоев.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Опыт -->
+    <section class="section section--line" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title"><span class="num">02</span> Опыт</h2>
+          <p class="section-sub">Из резюме: <a href="resume.html" style="color:var(--accent-bright)">полная версия →</a></p>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- Проекты -->
+    <section class="section section--line" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title"><span class="num">03</span> Проекты</h2>
+          <p class="section-sub">Нейрослоп честно помечен — ищи пунктирный значок.</p>
+        </div>
+
+        <div class="filters reveal" id="project-filters" role="group" aria-label="Фильтр проектов"></div>
+        <div class="projects-grid" id="projects-grid"></div>
+        <div class="projects-empty" id="projects-empty" hidden>В этой категории пока нет проектов.</div>
+      </div>
+    </section>
+
+    <!-- Навыки -->
+    <section class="section section--line" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title"><span class="num">04</span> Навыки</h2>
+          <p class="section-sub">Редактируется в одном конфиге вместе с резюме.</p>
+        </div>
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="section section--line" id="contacts">
+      <div class="container">
+        <div class="cta reveal">
+          <div>
+            <h2>Есть задача или предложение?</h2>
+            <p>Напишите на почту или в Telegram — отвечу.</p>
+          </div>
+          <div class="cta__actions">
+            <a class="btn btn--primary" href="mailto:slaval.125.sl@gmail.com">slaval.125.sl@gmail.com</a>
+            <a class="btn btn--ghost" href="https://t.me/rellomine" target="_blank" rel="noopener noreferrer">Telegram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© 2026 Вячеслав Лещенко · ReLLoMine</p>
+      <ul class="socials">
+        <li><a href="https://github.com/ReLLoMine" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src="assets/img/icons/gitHub.svg" alt=""></a></li>
+        <li><a href="https://vk.com/rellomine" target="_blank" rel="noopener noreferrer" aria-label="VK"><img src="assets/img/icons/vk.svg" alt=""></a></li>
+        <li><a href="https://x.com/rellomine1" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)"><img src="assets/img/icons/twitter.svg" alt=""></a></li>
+        <li><a href="https://www.linkedin.com/in/rellomine/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="assets/img/icons/linkedIn.svg" alt=""></a></li>
+        <li><a href="https://instagram.com/rellomine" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="assets/img/icons/instagram.svg" alt=""></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="project-modal" aria-label="Описание проекта">
+    <div class="modal__box" id="project-modal-content"></div>
+  </dialog>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Просмотр изображения">
+    <img id="lightbox-img" src="" alt="">
+    <button type="button" class="lightbox__close" data-close-lightbox aria-label="Закрыть">✕</button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" aria-label="Предыдущее изображение">‹</button>
+    <button type="button" class="lightbox__nav lightbox__nav--next" aria-label="Следующее изображение">›</button>
+  </dialog>
+
+  <script type="module" src="assets/js/main.js"></script>
 </body>
 </html>
