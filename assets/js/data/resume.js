@@ -2,7 +2,7 @@
 // Именно из этого файла собираются страница resume.html и блок «Опыт» на главной.
 // Правь данные здесь — вёрстка обновится сама.
 
-export const resume = {
+window.RESUME_DATA = {
   meta: {
     updated: '2026-12-29',
     title: 'Лещенко Вячеслав — DevOps / Platform Engineer',

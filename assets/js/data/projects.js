@@ -3,7 +3,7 @@
 // ai: true — проект написан с активным использованием нейросетей (бейдж «нейрослоп»).
 // cover — путь к картинке; если не указан, карточка рисует градиентную обложку с coverText.
 
-export const projectFilters = [
+window.PROJECT_FILTERS = [
   { id: 'all', label: 'Все' },
   { id: 'infra', label: 'Инфраструктура' },
   { id: 'tools', label: 'Инструменты' },
@@ -11,7 +11,7 @@ export const projectFilters = [
   { id: 'ai', label: 'нейрослоп' },
 ];
 
-export const projects = [
+window.PROJECTS = [
   {
     slug: 'okd-single-node',
     title: 'OKD Single Node',

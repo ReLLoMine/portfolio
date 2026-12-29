@@ -1,6 +1,11 @@
 // Общие утилиты для главной и страницы резюме.
+// Классический скрипт (не модуль), чтобы страницы открывались и через file://.
 
-export const MONTHS = [
+(function () {
+  'use strict';
+
+
+const MONTHS = [
   'Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь',
   'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь',
 ];
@@ -10,7 +15,7 @@ const MONTHS_GEN = [
   'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря',
 ];
 
-export function escapeHtml(value) {
+function escapeHtml(value) {
   return String(value ?? '')
     .replaceAll('&', '&amp;')
     .replaceAll('<', '&lt;')
@@ -19,7 +24,7 @@ export function escapeHtml(value) {
     .replaceAll("'", '&#39;');
 }
 
-export function pluralize(n, forms) {
+function pluralize(n, forms) {
   const n10 = n % 10;
   const n100 = n % 100;
   if (n10 === 1 && n100 !== 11) return forms[0];
@@ -27,7 +32,7 @@ export function pluralize(n, forms) {
   return forms[2];
 }
 
-export function parseMonth(value) {
+function parseMonth(value) {
   if (!value) return null;
   const [year, month] = value.split('-').map(Number);
   return { year, month };
@@ -39,7 +44,7 @@ function nowMonth() {
 }
 
 // Период в стиле hh.ru: «Декабрь 2024 — настоящее время»
-export function formatPeriod(from, to) {
+function formatPeriod(from, to) {
   const start = parseMonth(from);
   const startLabel = start ? `${MONTHS[start.month - 1]} ${start.year}` : '';
   if (!to) return `${startLabel} — настоящее время`;
@@ -48,7 +53,7 @@ export function formatPeriod(from, to) {
 }
 
 // Полных лет на дату birthDate (YYYY-MM-DD)
-export function ageFromBirth(birthDate, now = new Date()) {
+function ageFromBirth(birthDate, now = new Date()) {
   const [year, month, day] = birthDate.split('-').map(Number);
   let age = now.getFullYear() - year;
   const beforeBirthday =
@@ -59,7 +64,7 @@ export function ageFromBirth(birthDate, now = new Date()) {
 }
 
 // «Мужчина, 23 года, родился 4 декабря 2003»
-export function personalLine(personal) {
+function personalLine(personal) {
   const age = ageFromBirth(personal.birthDate);
   const [year, month, day] = personal.birthDate.split('-').map(Number);
   const born = `${day} ${MONTHS_GEN[month - 1]} ${year}`;
@@ -68,7 +73,7 @@ export function personalLine(personal) {
 }
 
 // Стаж: объединяем пересекающиеся интервалы месяцев (включительно).
-export function totalExperienceMonths(experience, now = new Date()) {
+function totalExperienceMonths(experience, now = new Date()) {
   const current = { year: now.getFullYear(), month: now.getMonth() + 1 };
   const intervals = experience
     .map((item) => {
@@ -97,7 +102,7 @@ export function totalExperienceMonths(experience, now = new Date()) {
   return merged.reduce((sum, [start, end]) => sum + (end - start + 1), 0);
 }
 
-export function totalExperienceLabel(experience, now = new Date()) {
+function totalExperienceLabel(experience, now = new Date()) {
   const total = totalExperienceMonths(experience, now);
   const years = Math.floor(total / 12);
   const months = total % 12;
@@ -107,7 +112,20 @@ export function totalExperienceLabel(experience, now = new Date()) {
   return parts.join(' ') || 'менее месяца';
 }
 
-export function formatUpdated(iso) {
+function formatUpdated(iso) {
   const [year, month, day] = iso.split('-').map(Number);
   return `${day} ${MONTHS_GEN[month - 1]} ${year}`;
 }
+
+  window.PortfolioShared = {
+    escapeHtml,
+    pluralize,
+    parseMonth,
+    formatPeriod,
+    ageFromBirth,
+    personalLine,
+    totalExperienceMonths,
+    totalExperienceLabel,
+    formatUpdated,
+  };
+})();

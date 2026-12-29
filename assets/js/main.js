@@ -1,10 +1,11 @@
-import { resume } from './data/resume.js';
-import { projects, projectFilters } from './data/projects.js';
-import {
-  escapeHtml,
-  formatPeriod,
-  totalExperienceLabel,
-} from './shared.js';
+// Главная страница. Классический скрипт (не модуль) — работает и через file://.
+(function () {
+  'use strict';
+
+  const { escapeHtml, formatPeriod, totalExperienceLabel } = window.PortfolioShared;
+  const resume = window.RESUME_DATA;
+  const projects = window.PROJECTS;
+  const projectFilters = window.PROJECT_FILTERS;
 
 const CATEGORY_LABEL = {
   infra: 'Инфраструктура',
@@ -441,3 +442,4 @@ if (document.readyState === 'loading') {
 } else {
   init();
 }
+})();

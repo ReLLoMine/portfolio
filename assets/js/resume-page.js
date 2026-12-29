@@ -1,11 +1,15 @@
-import { resume } from './data/resume.js';
-import {
-  escapeHtml,
-  formatPeriod,
-  personalLine,
-  totalExperienceLabel,
-  formatUpdated,
-} from './shared.js';
+// Страница резюме. Классический скрипт (не модуль) — работает и через file://.
+(function () {
+  'use strict';
+
+  const {
+    escapeHtml,
+    formatPeriod,
+    personalLine,
+    totalExperienceLabel,
+    formatUpdated,
+  } = window.PortfolioShared;
+  const resume = window.RESUME_DATA;
 
 function contactsHtml() {
   const preferred = resume.contacts.find((c) => c.note?.toLowerCase().includes('предпочитаемый'));
@@ -221,3 +225,4 @@ if (document.readyState === 'loading') {
 } else {
   init();
 }
+})();
