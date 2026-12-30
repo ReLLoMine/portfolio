@@ -21,12 +21,12 @@ window.PROJECTS = [
     ai: false,
     tags: ['OKD / OpenShift', 'Kubernetes', 'Tekton', 'NFS / LVM CSI', 'cert-manager', 'Go'],
     coverText: 'OKD',
-    description: 'Односерверный кластер OKD (OpenShift Origin) на bare metal: CI/CD на Tekton, гибридное хранилище, автоматический TLS и вебхук-уведомления в Telegram.',
+    description: 'Личный проект: односерверный кластер OKD (OpenShift) на bare metal — CI/CD на Tekton, гибридное хранилище, автоматический TLS и вебхук-уведомления в Telegram.',
     details: [
       'Кластер OKD (OpenShift) в конфигурации Single Node на физическом сервере.',
       'Гибридное хранилище: HostPath Provisioner для ВМ, NFS-сервер в Pod + NFS CSI Driver, LVM CSI Driver на отдельных дисках.',
       'cert-manager (Let’s Encrypt) + оператор openshift-routes для TLS на OpenShift Routes.',
-      'Tekton: собственный task для Git over SSH, производственные пайплайны, вебхуки pull_request: closed.',
+      'CI/CD на Tekton: собственный task для Git over SSH и пайплайны с запуском по вебхукам.',
       'Вебхук-сервис на Go для алертов в Telegram.',
       'Настроены SCC и RBAC для кастомных приложений и пайплайнов.',
     ],
@@ -45,7 +45,7 @@ window.PROJECTS = [
     description: 'Вебхук-сервис на Go, который принимает алерты кластера, применяет шаблоны и отправляет уведомления в Telegram.',
     details: [
       'Обработка входящих вебхуков и маршрутизация по шаблонам.',
-      'Упакован в Docker-образ, деплоится в OKD (манифесты k8s, пайплайн Tekton).',
+      'Упакован в Docker-образ; есть Kubernetes-манифесты для деплоя.',
     ],
     repo: 'https://github.com/ReLLoMine/webhook-notifapp',
     note: null,
